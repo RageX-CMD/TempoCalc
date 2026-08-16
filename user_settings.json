@@ -1,0 +1,74 @@
+{
+  "active_profile": "test",
+  "profiles": {
+    "Default": {
+      "levels": {
+        "amulette": 0,
+        "veredelung_helm": 0,
+        "veredelung_klinge": 0,
+        "veredelung_ruestung": 0,
+        "veredelung_schriftrolle": 0,
+        "veredelung_kette": 0,
+        "schriftsteine": 0,
+        "geheimrollen": 0,
+        "geister": 0,
+        "teamarbeit": 0,
+        "myoboku_balance": 0,
+        "myoboku_control": 0,
+        "myoboku_toad": 0,
+        "myoboku_tai": 0,
+        "myoboku_ninjutsu": 0
+      },
+      "pack_inventory": {
+        "Kampfkraft Paket": 7500,
+        "Kampfkraft Paket 2": 75000
+      }
+    },
+    "414": {
+      "levels": {
+        "amulette": 0,
+        "veredelung_helm": 0,
+        "veredelung_klinge": 0,
+        "veredelung_ruestung": 0,
+        "veredelung_schriftrolle": 0,
+        "veredelung_kette": 0,
+        "schriftsteine": 0,
+        "geheimrollen": 0,
+        "geister": 0,
+        "teamarbeit": 0,
+        "myoboku_balance": 0,
+        "myoboku_control": 0,
+        "myoboku_toad": 0,
+        "myoboku_tai": 0,
+        "myoboku_ninjutsu": 0
+      },
+      "pack_inventory": {
+        "Kampfkraft Paket": 7000000000,
+        "Kampfkraft Paket 2": 7000000000
+      }
+    },
+    "test": {
+      "levels": {
+        "amulette": 0,
+        "veredelung_helm": 0,
+        "veredelung_klinge": 0,
+        "veredelung_ruestung": 0,
+        "veredelung_schriftrolle": 0,
+        "veredelung_kette": 0,
+        "schriftsteine": 0,
+        "geheimrollen": 0,
+        "geister": 0,
+        "teamarbeit": 0,
+        "myoboku_balance": 0,
+        "myoboku_control": 0,
+        "myoboku_toad": 0,
+        "myoboku_tai": 0,
+        "myoboku_ninjutsu": 0
+      },
+      "pack_inventory": {
+        "Kampfkraft Paket": 7000000000,
+        "Kampfkraft Paket 2": 7000000000
+      }
+    }
+  }
+}
